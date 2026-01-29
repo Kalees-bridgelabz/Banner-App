@@ -1,0 +1,74 @@
+/*
+====================== UC2 – OOPS Banner using '+' ======================
+
+UC2 goal:
+- '*' and space use panni "O O P S" banner print pannradhu.
+- 7 line height, 9 character width maintain pannradhu.
+- Each row separate System.out.println().
+- String concatenation '+' operator use pannuvom.
+
+How UC2 works:
+- O, O, P, S letters manual-aa string patterns create pannrom.
+- Every println = banner oda oru row.
+- "+" operator use panni letters join pannuvom.
+
+Example idea:
+System.out.println(" ***** " + " ***** " + " ****** " + " ***** ");
+
+Drawbacks of UC2 approach:
+1. String is immutable in Java.
+2. Every '+' operation new temporary String object create pannum.
+3. Memory overhead adhigam.
+4. Garbage Collector work increase aagum.
+5. Large concatenation scenario-la performance slow aagum.
+6. Code modular illa; reuse panna kastam.
+7. Maintainability kammi.
+
+Conclusion UC2:
+- Output correct.
+- Logic understandable.
+- But memory & performance efficient illa.
+
+
+====================== UC3 – OOPS Banner using String.join() ======================
+
+UC3 goal:
+- UC2 same banner output maintain pannradhu.
+- '+' operator replace pannitu String.join() use pannradhu.
+- Memory efficiency improve pannradhu.
+- Code readability & structure improve pannradhu.
+
+What is String.join():
+- Static method from String class.
+- Multiple strings single object-aa join pannum.
+- Intermediate objects kammi.
+
+Syntax:
+String.join(" ", str1, str2, str3);
+
+How UC3 works:
+- Each row-ku letters separate string-aa define pannuvom.
+- String.join(" ", ...) use panni join pannuvom.
+- Final result single String object.
+
+Benefits of UC3:
+1. Single object creation.
+2. Reduced memory usage.
+3. Better performance.
+4. Cleaner & readable code.
+5. Refactoring practice improve aagum.
+6. Maintainability high.
+7. Real-world coding standard follow pannrom.
+
+Key Concept Differences:
+UC2 -> '+' creates many temporary objects.
+UC3 -> String.join() creates one efficient object.
+
+Interview One-Line Difference:
+UC2 uses string concatenation with memory overhead,
+UC3 uses String.join() for better performance and cleaner code.
+
+Final Conclusion:
+- UC2 = Basic implementation.
+- UC3 = Optimized & professional implementation.
+*/
