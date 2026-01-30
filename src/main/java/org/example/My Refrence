@@ -1,0 +1,168 @@
+/*
+============================== UC7 – STORE CHARACTER PATTERN IN A CLASS (TANGLISH) ==============================
+
+UC7 Goal:
+- Previous UC output same “OOPS” banner maintain pannradhu.
+- Oru dedicated class create panni ovvoru character-um athoda 7-line pattern-um store pannradhu.
+- Pattern management centralize pannradhu.
+- OOPS principles (Encapsulation, Modularity, Reusability) apply pannradhu.
+
+
+-------------------------------- WHY UC7 NEEDED? (UC6 DRAWBACK) --------------------------------
+
+UC6-la:
+- Ovvoru letter-ku separate helper methods irundhadhu (getOPattern, getPPattern…).
+- New letter add panna new method create panna vendiyadhu.
+- Pattern logic multiple places-la spread aagidum.
+- Centralized structure illa.
+
+Problem Summary:
+- Scale panna kastam (A–Z letters add panna).
+- Pattern management scattered.
+- Reusability limited.
+
+
+-------------------------------- UC7 IDEA --------------------------------
+
+UC7 Solution:
+- `CharacterPattern` nu oru class create pannuvom.
+- Indha class encapsulate pannum:
+   1. Character (e.g., 'O', 'P', 'S')
+   2. Athoda 7-line banner pattern (String array)
+
+- Ovvoru character-ku object create pannuvom.
+- Main method-la indha objects use pannitu banner build pannuvom.
+- Loop + StringBuilder use panni print pannuvom.
+
+Meaning:
+Pattern data separate-aa object-la store pannrom.
+Display logic separate-aa irukkum.
+
+
+-------------------------------- KEY CONCEPTS USED --------------------------------
+
+1. Inner Static Class
+   - Outer class-kulla define pannra nested class.
+   - Outer class object create panna thevai illa.
+   - Logical grouping-kku useful.
+
+2. Instance Variables
+   - `character`, `pattern` fields.
+   - Ovvoru object-um own state maintain pannum.
+
+3. Constructor
+   - Object create aagumbodhu values initialize pannum.
+   - Character + pattern set pannum.
+
+4. Getter Methods
+   - Private fields access panna public methods.
+   - Encapsulation follow pannrom.
+
+5. StringBuilder
+   - Efficient string concatenation.
+   - Multiple temporary String objects avoid pannum.
+
+6. Array of Objects
+   - Multiple CharacterPattern objects store pannuvom.
+   - Structured data management.
+
+7. JavaDoc Comments
+   - Class & methods document panna use pannuvom.
+   - Readability improve pannum.
+
+
+-------------------------------- OOPS PRINCIPLES APPLIED --------------------------------
+
+ENCAPSULATION:
+- CharacterPattern class-kulla character + pattern hide pannrom.
+
+MODULARITY:
+- Pattern storage separate, display logic separate.
+
+REUSABILITY / EXTENSIBILITY:
+- New letters easy-aa add pannalaam, core logic change panna thevai illa.
+
+ABSTRACTION:
+- Main method getter moolama data access pannum, internal logic theriyadhu.
+
+IMMUTABILITY (Design Intent):
+- Constructor-la set pannina pattern change panna maatom.
+
+SINGLE RESPONSIBILITY PRINCIPLE:
+- CharacterPattern → pattern storage.
+- Main class → banner display.
+
+SEPARATION OF CONCERNS:
+- Data representation & printing logic clear-aa separate.
+
+
+-------------------------------- HOW UC7 WORKS (HIGH LEVEL) --------------------------------
+
+Step 1:
+Inner static class `CharacterPattern` define pannuvom.
+
+Step 2:
+Constructor use panni character + pattern set pannuvom.
+
+Step 3:
+O, P, S letters-ku objects create pannuvom.
+
+Step 4:
+Objects array-la store pannuvom.
+
+Step 5:
+Nested loops use pannuvom:
+- Outer loop → row iterate (0–6)
+- Inner loop → characters iterate
+- StringBuilder use panni join pannuvom.
+
+Step 6:
+Final line print pannuvom.
+
+
+-------------------------------- BENEFITS OF UC7 --------------------------------
+
+1. Centralized Pattern Management
+2. New letters easy add
+3. Clean & organized structure
+4. High scalability
+5. Maintainability high
+6. Professional OOP design
+7. Duplicate logic reduce
+8. Clear responsibility separation
+
+
+-------------------------------- OUTPUT --------------------------------
+
+- Visual banner UC6 same.
+- 7-line height maintain.
+- Alignment same.
+- Internal architecture dhaan improve aagum.
+
+
+-------------------------------- FINAL UC7 CONCLUSION --------------------------------
+
+UC7 = UC6 + Object-Oriented Design + Centralized Pattern Storage.
+
+Structure: Object-based
+Logic: Class-kulla encapsulate pannirukkom
+Output: Same
+Maintainability: Very High
+Scalability: Very High
+Professional Quality: Excellent
+
+
+-------------------------------- OVERALL UC PROGRESSION --------------------------------
+
+UC2 -> '+' concatenation; basic, memory overhead adhigam.
+UC3 -> String.join(); string efficiency improve.
+UC4 -> Array + Loop; modularity improve.
+UC5 -> Inline Array + Loop; concise & readable.
+UC6 -> Helper Methods + Loop; abstraction & DRY principle.
+UC7 -> Class + Objects; full OOP design with centralized pattern storage.
+
+
+INTERVIEW ONE-LINE SUMMARY:
+UC7 oru CharacterPattern class create panni character-to-pattern mapping encapsulate pannum,
+adhula centralized storage, scalability, reusability achieve pannrom using core OOPS principles.
+*/
