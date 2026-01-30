@@ -1,0 +1,93 @@
+/*
+============================== UC8 – MAP + FUNCTION BANNER (TANGLISH) ==============================
+
+UC8 Goal:
+- Character patterns centralized-aa store pannradhu.
+- Map use panni fast lookup achieve pannradhu.
+- Word build pannumbodhu direct pattern retrieve pannradhu.
+- Output same OOPS banner maintain pannradhu.
+
+
+---------------- WHY UC8? ----------------
+
+UC7-la class use panninom.
+Aana:
+- Multiple objects create panna vendiyadhu.
+- Lookup direct illa.
+- New letters add panna extra code thevai.
+
+UC8 solution:
+- HashMap use pannuvom.
+- Key = Character
+- Value = Pattern (String array)
+- Centralized storage + fast access.
+
+
+---------------- KEY CONCEPTS ----------------
+
+1. HashMap
+   - Key-Value storage.
+   - Fast retrieval.
+   - Pattern centralized storage.
+
+2. StringBuilder
+   - Efficient string concatenation.
+   - Temporary String objects avoid pannum.
+
+3. Static Methods
+   - Object create panna thevai illa.
+   - Utility logic-ku use pannrom.
+
+4. Nested Loops
+   - Outer loop → rows (0–6)
+   - Inner loop → letters iterate pannum.
+
+
+---------------- HOW UC8 WORKS ----------------
+
+Step 1:
+buildPatternMap() → O, P, S patterns Map-la store pannum.
+
+Step 2:
+renderBanner("OOPS") → word iterate pannum.
+
+Step 3:
+Map-lendhu pattern eduthu join pannum.
+
+Step 4:
+Banner print pannum.
+
+
+---------------- BENEFITS ----------------
+
+Encapsulation:
+- Pattern data Map-kulla hide pannrom.
+
+Modularity:
+- Pattern creation separate, display logic separate.
+
+Reusability:
+- Any word banner print panna mudiyum.
+
+Scalability:
+- New letter add panna oru map.put pothum.
+
+Cleaner Code:
+- Object creation kammi.
+
+
+---------------- FINAL CONCLUSION ----------------
+
+UC8 = UC7 + Collections Framework.
+
+Structure: Map-based
+Logic: Function-driven
+Output: Same
+Maintainability: Very High
+Scalability: Excellent
+
+
+INTERVIEW ONE-LINE:
+UC8 HashMap use panni centralized character pattern lookup achieve pannum,
+adhunaala banner generation scalable, reusable, efficient aagum.
+*/
