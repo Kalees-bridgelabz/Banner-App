@@ -1,0 +1,117 @@
+/*
+============================== UC5 – OOPS BANNER USING INLINE ARRAY INITIALIZATION ==============================
+
+UC5 Goal:
+- “OOPS” banner same output maintain pannradhu.
+- Array declare + initialize + populate ellam oru single statement-la pannradhu.
+- String.join() use pannitu compact & readable code achieve pannradhu.
+- Loop use panni print pannradhu (UC4 benefit maintain pannrom).
+
+
+-------------------------------- WHY UC5 NEEDED? (UC4 DRAWBACK) --------------------------------
+
+UC4-la:
+- First array declare pannuvom.
+- Apram each index-ku separate assignment pannuvom.
+- Lines adhigam na code verbose aagum.
+- Extra statements increase aagum.
+
+Example UC4 Style:
+String[] banner = new String[7];
+banner[0] = ...;
+banner[1] = ...;
+
+Problem:
+- Lengthy code
+- Less concise
+- Extra population statements
+
+
+-------------------------------- UC5 IDEA --------------------------------
+
+UC5 solution:
+- Array declaration + initialization same line-la pannuvom.
+- {} braces use pannitu inline values define pannuvom.
+- Ovvoru element-um String.join() result-aa irukkum.
+
+Meaning:
+Separate population illa.
+Everything one compact structure-la visible.
+
+
+-------------------------------- HOW UC5 WORKS --------------------------------
+
+Step 1:
+String array inline-aa create pannuvom.
+
+Step 2:
+Each element = String.join() call.
+
+Step 3:
+Enhanced for-loop use panni print pannuvom.
+
+
+-------------------------------- SAMPLE STRUCTURE IDEA --------------------------------
+
+String[] banner = {
+    String.join(" ", ...),
+    String.join(" ", ...),
+    ...
+};
+
+for(String line : banner) {
+    System.out.println(line);
+}
+
+
+-------------------------------- BENEFITS OF UC5 --------------------------------
+
+1. Code Conciseness
+   - Lines kammi.
+   - Verbose statements illa.
+
+2. Improved Readability
+   - All banner lines single block-la visible.
+
+3. Reduced Variables
+   - Intermediate assignments illa.
+
+4. Maintains Modularity
+   - Array + Loop structure still irukku.
+
+5. Clean Professional Code
+   - Industry standard approach.
+
+6. Easy Maintenance
+   - Modify panna one place pothum.
+
+
+-------------------------------- OUTPUT --------------------------------
+
+- UC4 output exact same.
+- Visual banner change illa.
+- 7 line height maintain.
+- Proper alignment maintain.
+
+
+-------------------------------- FINAL UC5 CONCLUSION --------------------------------
+
+UC5 = UC4 + Code Conciseness.
+
+Structure same,
+Logic same,
+Output same,
+But code short, clean, professional.
+
+
+-------------------------------- OVERALL UC PROGRESSION --------------------------------
+
+UC2 -> '+' operator basic approach, memory overhead.
+UC3 -> String.join() memory efficiency.
+UC4 -> Array + Loop modularity.
+UC5 -> Inline Array + Loop conciseness + modularity.
+
+
+INTERVIEW ONE-LINE SUMMARY:
+UC5 uses inline array initialization with String.join() to produce concise, readable, and modular banner code while preserving performance and maintainability.
+*/
