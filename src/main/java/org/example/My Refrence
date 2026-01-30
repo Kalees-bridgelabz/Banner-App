@@ -1,0 +1,153 @@
+/*
+============================== UC6 – REFACTOR BANNER LOGIC INTO FUNCTIONS (TANGLISH) ==============================
+
+UC6 Goal:
+- UC5 same “OOPS” banner output maintain pannradhu.
+- Banner pattern logic-a separate helper methods-la split pannradhu.
+- Modularity, Reusability, Maintainability improve pannradhu.
+- Methods call pannitu array build pannuvom, loop use panni print pannuvom.
+
+
+-------------------------------- WHY UC6 NEEDED? (UC5 DRAWBACK) --------------------------------
+
+UC5-la:
+- Inline array short & clean-aa irukkum.
+- Aana pattern strings ellam hardcode panniruppom.
+- Logic array-kulla embed aagidum.
+- Vera words-ku reuse panna kastam.
+- DRY principle (Don’t Repeat Yourself) break aagum.
+
+Problem Summary:
+- Hardcoded patterns.
+- Reuse panna mudiyadhu.
+- Change venumna multiple places edit panna vendiyadhu.
+
+
+-------------------------------- UC6 IDEA --------------------------------
+
+UC6 Solution:
+- O, P, S letters-ku separate static helper methods create pannuvom.
+  Example:
+  getOPattern()
+  getPPattern()
+  getSPattern()
+
+- Ovvoru method-um 7 lines String array return pannum.
+- Main method-la indha methods call pannitu final banner compose pannuvom.
+- Loop use panni final banner print pannuvom.
+
+Meaning:
+Pattern creation logic method-kulla hide pannrom.
+Main code clean & readable aagum.
+
+
+-------------------------------- KEY CONCEPTS USED --------------------------------
+
+1. Static Methods
+   - Class-ku belong pannum, object create panna thevai illa.
+   - Utility operations-ku use pannuvom.
+
+2. Helper Methods
+   - Small purpose methods.
+   - Oru letter pattern build panna use pannuvom.
+
+3. Method Abstraction
+   - Complex logic method name-kulla hide pannrom.
+   - Main method simple-aa irukkum.
+
+4. DRY Principle
+   - Duplicate code avoid pannrom.
+   - Example: “OOPS”-la O repeat aagudhu → single method pothum.
+
+5. Array Initialization via Methods
+   - Methods return values use panni array populate pannuvom.
+
+6. Loop-Based Rendering
+   - Enhanced for-loop use panni lines print pannuvom.
+
+
+-------------------------------- HOW UC6 WORKS (HIGH LEVEL) --------------------------------
+
+Step 1:
+Static helper methods define pannuvom:
+getOPattern(), getPPattern(), getSPattern()
+
+Step 2:
+Ovvoru method-um String.join() use panni 7 lines array return pannum.
+
+Step 3:
+main() method-la indha arrays combine panni final banner lines build pannuvom.
+
+Step 4:
+Enhanced for-loop use panni banner print pannuvom.
+
+
+-------------------------------- SAMPLE STRUCTURE IDEA --------------------------------
+
+static String[] getOPattern() { ... }
+static String[] getPPattern() { ... }
+static String[] getSPattern() { ... }
+
+public static void main(String[] args) {
+    // method results use panni banner compose pannuvom
+    // loop use panni print pannuvom
+}
+
+
+-------------------------------- BENEFITS OF UC6 --------------------------------
+
+1. Reusability
+   - Same letter methods vera words-ku use pannalaam.
+
+2. Modularity
+   - Ovvoru letter-ku separate responsibility.
+
+3. Encapsulation
+   - Pattern logic method-kulla hide aagum.
+
+4. Readability
+   - Main method clean & easy to understand.
+
+5. Maintainability
+   - Change venumna one method edit pannina pothum.
+
+6. DRY Compliance
+   - Duplicate code avoid pannrom.
+
+7. Code Composition
+   - Small units combine panni big banner create pannrom.
+
+
+-------------------------------- OUTPUT --------------------------------
+
+- Visual output UC5 same.
+- 7 lines height maintain.
+- Alignment same.
+- Internal structure dhaan improve aagum.
+
+
+-------------------------------- FINAL UC6 CONCLUSION --------------------------------
+
+UC6 = UC5 + Abstraction + Reusability.
+
+Structure: Modular
+Logic: Methods-la abstract pannirukkom
+Output: Same
+Maintainability: High
+Professional Quality: Very High
+
+
+-------------------------------- OVERALL UC PROGRESSION --------------------------------
+
+UC2 -> '+' concatenation; basic, memory overhead adhigam.
+UC3 -> String.join(); string efficiency improve.
+UC4 -> Array + Loop; modularity improve.
+UC5 -> Inline Array + Loop; concise & readable.
+UC6 -> Helper Methods + Loop; maximum reusability, abstraction, maintainability.
+
+
+INTERVIEW ONE-LINE SUMMARY:
+UC6 helper methods use panni banner generation logic abstract pannum,
+DRY principle follow pannum,
+clean, modular, reusable, maintainable code achieve pannum without output change.
+*/
