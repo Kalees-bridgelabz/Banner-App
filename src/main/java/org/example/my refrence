@@ -1,0 +1,116 @@
+/*
+=========================== OOPS BANNER – UC2, UC3, UC4 SUMMARY (TANGLISH) ===========================
+
+Indha program “OOPS” banner-a '*' and space use panni print pannum.
+Each letter 7 line height-um fixed width-um maintain pannum.
+UC2 → UC3 → UC4 nu step-by-step code improve pannrom
+(performance, readability, modularity, maintainability).
+
+
+-------------------------------- UC2 – Using '+' String Concatenation --------------------------------
+
+Goal:
+- '*' and space use panni OOPS banner print pannradhu.
+- Multiple System.out.println() use pannuvom.
+- Strings join panna '+' operator use pannuvom.
+
+How UC2 Works:
+- O, O, P, S letters manual-aa string pattern create pannrom.
+- Ovvoru row-kum separate println.
+- '+' use panni letters join pannrom.
+
+Advantages:
+- Beginner-friendly.
+- Easy logic understanding.
+
+Drawbacks:
+- Java String immutable.
+- Ovvoru '+' operation-kum new temporary String object create aagum.
+- Memory usage adhigam.
+- Garbage Collector load increase aagum.
+- Repetition adhigam.
+- Maintain panna kastam.
+- Modular illa.
+
+Conclusion UC2:
+- Output correct.
+- Optimization illa.
+- Basic level implementation.
+
+
+-------------------------------- UC3 – Using String.join() --------------------------------
+
+Goal:
+- UC2 same banner output maintain pannradhu.
+- '+' replace pannitu String.join() use pannradhu.
+- Memory efficiency improve pannradhu.
+
+How UC3 Works:
+- String.join(" ", str1, str2, ...) use panni strings join pannuvom.
+- Intermediate objects kammi create aagum.
+- Aana still multiple println irukkum.
+
+Advantages:
+- Temporary String objects kammi.
+- Cleaner syntax.
+- Better performance compared to '+'.
+- Professional coding touch.
+
+Drawbacks:
+- Print statements repetition innum irukku.
+- Full modular structure illa.
+- Maintainability improve aagum but perfect illa.
+
+Conclusion UC3:
+- String efficiency improve pannom.
+- Structure improve panna innum chance irukku.
+
+
+-------------------------------- UC4 – Using String Array and Loop --------------------------------
+
+Goal:
+- Same banner output maintain pannradhu.
+- All banner lines array-la store pannradhu.
+- Loop use panni print pannradhu instead of multiple println.
+
+How UC4 Works:
+- String array create pannuvom.
+- Ovvoru row-um String.join() use panni array-la store pannuvom.
+- for-each loop use panni array traverse pannitu print pannuvom.
+
+Advantages:
+- Repetitive println remove aagum.
+- Data centralized (one place-la irukkum).
+- Easy modify / extend.
+- Clean & readable code.
+- Maintainability high.
+- Reusable logic.
+- Scalable design.
+- Array + Loop concept demonstrate pannum.
+
+Drawbacks:
+- Beginner-ku konjam complex feel aagalam compared to UC2.
+
+Conclusion UC4:
+- Best structured approach.
+- Professional & scalable solution.
+
+
+-------------------------------- FINAL COMPARISON --------------------------------
+
+UC2 -> '+' use pannum; memory overhead adhigam; repetition adhigam.
+UC3 -> String.join() use pannum; memory better; aana prints repetition irukku.
+UC4 -> Array + Loop use pannum; modular, maintainable, reusable, clean.
+
+
+Interview One-Line Summary:
+UC2 basic concatenation, UC3 memory efficiency improve pannum,
+UC4 modularity & maintainability improve pannum using array and loop.
+
+
+Overall Learning Outcome:
+- String immutability purinjukaradhu.
+- Efficient string building techniques kathukaradhu.
+- Refactoring importance purinjukaradhu.
+- Arrays & loops use panni repetition reduce pannradhu.
+*/
